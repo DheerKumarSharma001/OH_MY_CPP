@@ -7,102 +7,102 @@ The goal is to improve problem-solving, logical thinking, programming fundamenta
 ## Project Roadmap
 
 ### Day 01 — Basic Logic & Input/Output
-- [X] Simple Calculator
-- [X] Age Calculator
-- [X] Even or Odd Checker
-- [X] Temperature Converter
-- [X] Number Guessing Game
+- ✅ Simple Calculator
+- ✅ Age Calculator
+- ✅ Even or Odd Checker
+- ✅ Temperature Converter
+- ✅ Number Guessing Game
 
 ### Day 02 — Conditional Statements
-- [ ] Grade Calculator
-- [ ] Electricity Bill Calculator
-- [ ] Simple ATM Simulation
-- [ ] Leap Year Checker
-- [ ] Rock Paper Scissors
+- ⬜ Grade Calculator
+- ⬜ Electricity Bill Calculator
+- ⬜ Simple ATM Simulation
+- ⬜ Leap Year Checker
+- ⬜ Rock Paper Scissors
 
 ### Day 03 — Loops
-- [ ] Multiplication Table Generator
-- [ ] Factorial Calculator
-- [ ] Prime Number Checker
-- [ ] Fibonacci Series Generator
-- [ ] Pattern Printing Program
+- ⬜ Multiplication Table Generator
+- ⬜ Factorial Calculator
+- ⬜ Prime Number Checker
+- ⬜ Fibonacci Series Generator
+- ⬜ Pattern Printing Program
 
 ### Day 04 — Functions
-- [ ] Calculator Using Functions
-- [ ] Unit Converter
-- [ ] GCD & LCM Calculator
-- [ ] Student Grade Management
-- [ ] Mathematical Quiz Game
+- ⬜ Calculator Using Functions
+- ⬜ Unit Converter
+- ⬜ GCD & LCM Calculator
+- ⬜ Student Grade Management
+- ⬜ Mathematical Quiz Game
 
 ### Day 05 — Arrays
-- [ ] Find Largest & Smallest Number
-- [ ] Array Sorting Visualizer (Console)
-- [ ] Remove Duplicate Elements
-- [ ] Student Marks Analyzer
-- [ ] Inventory Management System
+- ⬜ Find Largest & Smallest Number
+- ⬜ Array Sorting Visualizer (Console)
+- ⬜ Remove Duplicate Elements
+- ⬜ Student Marks Analyzer
+- ⬜ Inventory Management System
 
 ### Day 06 — Strings
-- [ ] Palindrome Checker
-- [ ] Word Counter
-- [ ] Password Strength Checker
-- [ ] Text Encryption & Decryption
-- [ ] Mini Text Editor
+- ⬜ Palindrome Checker
+- ⬜ Word Counter
+- ⬜ Password Strength Checker
+- ⬜ Text Encryption & Decryption
+- ⬜ Mini Text Editor
 
 ### Day 07 — Pointers & References
-- [ ] Swap Using Pointers
-- [ ] Dynamic Array Manager
-- [ ] Memory Address Explorer
-- [ ] Dynamic Student Records
-- [ ] Mini Memory Management Simulator
+- ⬜ Swap Using Pointers
+- ⬜ Dynamic Array Manager
+- ⬜ Memory Address Explorer
+- ⬜ Dynamic Student Records
+- ⬜ Mini Memory Management Simulator
 
 ### Day 08 — Object-Oriented Programming
-- [ ] Bank Account System
-- [ ] Library Management System
-- [ ] Employee Management System
-- [ ] Vehicle Rental System
-- [ ] School Management System
+- ⬜ Bank Account System
+- ⬜ Library Management System
+- ⬜ Employee Management System
+- ⬜ Vehicle Rental System
+- ⬜ School Management System
 
 ### Day 09 — STL & Data Structures
-- [ ] Contact Book
-- [ ] To-Do List Manager
-- [ ] Expense Tracker
-- [ ] Quiz Application
-- [ ] File Organizer
+- ⬜ Contact Book
+- ⬜ To-Do List Manager
+- ⬜ Expense Tracker
+- ⬜ Quiz Application
+- ⬜ File Organizer
 
 ### Day 10 — File Handling
-- [ ] Notes Application
-- [ ] Personal Diary
-- [ ] Student Database
-- [ ] Login & Registration System
-- [ ] Billing Management System
+- ⬜ Notes Application
+- ⬜ Personal Diary
+- ⬜ Student Database
+- ⬜ Login & Registration System
+- ⬜ Billing Management System
 
 ### Day 11 — Intermediate Projects
-- [ ] Tic-Tac-Toe
-- [ ] Snake Game (Console)
-- [ ] Sudoku Validator
-- [ ] Railway Reservation System
-- [ ] Hotel Management System
+- ⬜ Tic-Tac-Toe
+- ⬜ Snake Game (Console)
+- ⬜ Sudoku Validator
+- ⬜ Railway Reservation System
+- ⬜ Hotel Management System
 
 ### Day 12 — Advanced Projects
-- [ ] Chess Game
-- [ ] Banking Management Software
-- [ ] Mini Search Engine
-- [ ] Command-Line File Explorer
-- [ ] Database Management Simulator
+- ⬜ Chess Game
+- ⬜ Banking Management Software
+- ⬜ Mini Search Engine
+- ⬜ Command-Line File Explorer
+- ⬜ Database Management Simulator
 
 ### Day 13 — Professional-Level Projects
-- [ ] HTTP Web Server
-- [ ] Multi-Client Chat Application
-- [ ] Custom Memory Allocator
-- [ ] Mini Programming Language Interpreter
-- [ ] Multithreaded Download Manager
+- ⬜ HTTP Web Server
+- ⬜ Multi-Client Chat Application
+- ⬜ Custom Memory Allocator
+- ⬜ Mini Programming Language Interpreter
+- ⬜ Multithreaded Download Manager
 
 ### Day 14 — Major Portfolio Projects
-- [ ] Personal Finance Management Software
-- [ ] Music Player with Playlists
-- [ ] Student Management Desktop Application
-- [ ] E-commerce Backend System
-- [ ] Mini Database Engine
+- ⬜ Personal Finance Management Software
+- ⬜ Music Player with Playlists
+- ⬜ Student Management Desktop Application
+- ⬜ E-commerce Backend System
+- ⬜ Mini Database Engine
 
 ---
 
