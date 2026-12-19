@@ -155,7 +155,7 @@ CPP-Projects/
 
 | Milestone | Projects | Status |
 |---|---:|---|
-| Beginner | 15 | Not Started |
+| Beginner | 15 | ✅ Started |
 | Fundamentals | 20 | Not Started |
 | Intermediate | 15 | Not Started |
 | Advanced & Professional | 20 | Not Started |
