@@ -7,11 +7,11 @@ The goal is to improve problem-solving, logical thinking, programming fundamenta
 ## Project Roadmap
 
 ### Day 01 — Basic Logic & Input/Output
-- [ ] Simple Calculator
-- [ ] Age Calculator
-- [ ] Even or Odd Checker
-- [ ] Temperature Converter
-- [ ] Number Guessing Game
+- [X] Simple Calculator
+- [X] Age Calculator
+- [X] Even or Odd Checker
+- [X] Temperature Converter
+- [X] Number Guessing Game
 
 ### Day 02 — Conditional Statements
 - [ ] Grade Calculator
