@@ -1,173 +1,141 @@
-# C++ Projects — 14 Days of Coding
+# C++ Task Collection
 
-A structured C++ programming journey featuring **70 projects**, progressing from basic programming concepts to advanced, real-world applications.
+A growing collection of C++ practice tasks for building strong fundamentals and practical problem-solving skills.
 
-The goal is to improve problem-solving, logical thinking, programming fundamentals, and practical development skills through hands-on projects.
+**Progress: 5 of 70 tasks completed**
 
-## Project Roadmap
+## Completed Tasks
 
-### Day 01 — Basic Logic & Input/Output
-- ✅ Simple Calculator
-- ✅ Age Calculator
-- ✅ Even or Odd Checker
-- ✅ Temperature Converter
-- ✅ Number Guessing Game
+| Task | Folder | Run |
+|---|---|---|
+| Simple Calculator | [`Simple-Calculator`](./Simple-Calculator) | `g++ Simple-Calculator/main.cpp -o simple-calculator && ./simple-calculator` |
+| Age Calculator | [`Age-Calculator`](./Age-Calculator) | `g++ Age-Calculator/main.cpp -o age-calculator && ./age-calculator` |
+| Even or Odd | [`Even-Odd`](./Even-Odd) | `g++ Even-Odd/main.cpp -o even-odd && ./even-odd` |
+| Temperature Converter | [`Temperature-Converter`](./Temperature-Converter) | `g++ Temperature-Converter/main.cpp -o temperature-converter && ./temperature-converter` |
+| Number Guessing Game | [`Number-Guessing-Game`](./Number-Guessing-Game) | `g++ Number-Guessing-Game/main.cpp -o number-guessing-game && ./number-guessing-game` |
 
-### Day 02 — Conditional Statements
-- ⬜ Grade Calculator
-- ⬜ Electricity Bill Calculator
-- ⬜ Simple ATM Simulation
-- ⬜ Leap Year Checker
-- ⬜ Rock Paper Scissors
+## Upcoming Tasks
 
-### Day 03 — Loops
-- ⬜ Multiplication Table Generator
-- ⬜ Factorial Calculator
-- ⬜ Prime Number Checker
-- ⬜ Fibonacci Series Generator
-- ⬜ Pattern Printing Program
+### Basic Logic
+- [ ] Grade Calculator
+- [ ] Electricity Bill Calculator
+- [ ] ATM Simulation
+- [ ] Leap Year Checker
+- [ ] Rock Paper Scissors
 
-### Day 04 — Functions
-- ⬜ Calculator Using Functions
-- ⬜ Unit Converter
-- ⬜ GCD & LCM Calculator
-- ⬜ Student Grade Management
-- ⬜ Mathematical Quiz Game
+### Loops
+- [ ] Multiplication Table
+- [ ] Factorial Calculator
+- [ ] Prime Number Checker
+- [ ] Fibonacci Sequence
+- [ ] Pattern Printer
 
-### Day 05 — Arrays
-- ⬜ Find Largest & Smallest Number
-- ⬜ Array Sorting Visualizer (Console)
-- ⬜ Remove Duplicate Elements
-- ⬜ Student Marks Analyzer
-- ⬜ Inventory Management System
+### Functions
+- [ ] Calculator with Functions
+- [ ] Unit Converter
+- [ ] GCD and LCM Calculator
+- [ ] Student Grade Manager
+- [ ] Math Quiz
 
-### Day 06 — Strings
-- ⬜ Palindrome Checker
-- ⬜ Word Counter
-- ⬜ Password Strength Checker
-- ⬜ Text Encryption & Decryption
-- ⬜ Mini Text Editor
+### Arrays
+- [ ] Largest and Smallest Finder
+- [ ] Array Sorter
+- [ ] Duplicate Remover
+- [ ] Marks Analyzer
+- [ ] Inventory Manager
 
-### Day 07 — Pointers & References
-- ⬜ Swap Using Pointers
-- ⬜ Dynamic Array Manager
-- ⬜ Memory Address Explorer
-- ⬜ Dynamic Student Records
-- ⬜ Mini Memory Management Simulator
+### Strings
+- [ ] Palindrome Checker
+- [ ] Word Counter
+- [ ] Password Strength Checker
+- [ ] Text Encryption and Decryption
+- [ ] Text Editor
 
-### Day 08 — Object-Oriented Programming
-- ⬜ Bank Account System
-- ⬜ Library Management System
-- ⬜ Employee Management System
-- ⬜ Vehicle Rental System
-- ⬜ School Management System
+### Pointers and Memory
+- [ ] Pointer-Based Swap
+- [ ] Dynamic Array Manager
+- [ ] Memory Address Explorer
+- [ ] Dynamic Student Records
+- [ ] Memory Management Simulator
 
-### Day 09 — STL & Data Structures
-- ⬜ Contact Book
-- ⬜ To-Do List Manager
-- ⬜ Expense Tracker
-- ⬜ Quiz Application
-- ⬜ File Organizer
+### Object-Oriented Programming
+- [ ] Bank Account System
+- [ ] Library Manager
+- [ ] Employee Manager
+- [ ] Vehicle Rental System
+- [ ] School Manager
 
-### Day 10 — File Handling
-- ⬜ Notes Application
-- ⬜ Personal Diary
-- ⬜ Student Database
-- ⬜ Login & Registration System
-- ⬜ Billing Management System
+### STL and Data Structures
+- [ ] Contact Book
+- [ ] To-Do List
+- [ ] Expense Tracker
+- [ ] Quiz App
+- [ ] File Organizer
 
-### Day 11 — Intermediate Projects
-- ⬜ Tic-Tac-Toe
-- ⬜ Snake Game (Console)
-- ⬜ Sudoku Validator
-- ⬜ Railway Reservation System
-- ⬜ Hotel Management System
+### File Handling
+- [ ] Notes App
+- [ ] Personal Diary
+- [ ] Student Database
+- [ ] Login and Registration
+- [ ] Billing System
 
-### Day 12 — Advanced Projects
-- ⬜ Chess Game
-- ⬜ Banking Management Software
-- ⬜ Mini Search Engine
-- ⬜ Command-Line File Explorer
-- ⬜ Database Management Simulator
+### Intermediate Applications
+- [ ] Tic-Tac-Toe
+- [ ] Snake
+- [ ] Sudoku Validator
+- [ ] Railway Reservation
+- [ ] Hotel Manager
 
-### Day 13 — Professional-Level Projects
-- ⬜ HTTP Web Server
-- ⬜ Multi-Client Chat Application
-- ⬜ Custom Memory Allocator
-- ⬜ Mini Programming Language Interpreter
-- ⬜ Multithreaded Download Manager
+### Advanced Applications
+- [ ] Chess
+- [ ] Banking Software
+- [ ] Search Engine
+- [ ] Command-Line File Explorer
+- [ ] Database Simulator
 
-### Day 14 — Major Portfolio Projects
-- ⬜ Personal Finance Management Software
-- ⬜ Music Player with Playlists
-- ⬜ Student Management Desktop Application
-- ⬜ E-commerce Backend System
-- ⬜ Mini Database Engine
+### Professional Applications
+- [ ] HTTP Server
+- [ ] Multi-Client Chat
+- [ ] Custom Memory Allocator
+- [ ] Mini Language Interpreter
+- [ ] Multithreaded Downloader
 
----
+### Portfolio Projects
+- [ ] Personal Finance Manager
+- [ ] Music Player
+- [ ] Student Management Desktop App
+- [ ] E-Commerce Backend
+- [ ] Mini Database Engine
 
-## Technologies & Concepts
-
-- C++ Fundamentals
-- Input / Output
-- Conditional Statements
-- Loops
-- Functions
-- Arrays & Strings
-- Pointers & References
-- Object-Oriented Programming
-- Standard Template Library (STL)
-- File Handling
-- Data Structures & Algorithms
-- Exception Handling
-- Multithreading
-
-## Repository Structure
+## Repository Layout
 
 ```text
-CPP-Projects/
-│
-├── Day-01/
-│   ├── Simple-Calculator/
-│   ├── Age-Calculator/
-│   ├── Even-Odd-Checker/
-│   ├── Temperature-Converter/
-│   └── Number-Guessing-Game/
-│
-├── Day-02/
-├── Day-03/
-├── Day-04/
-├── ...
-│
-└── Day-14/
+.
+├── Simple-Calculator/
+│   └── main.cpp
+├── Age-Calculator/
+│   └── main.cpp
+├── Even-Odd/
+│   └── main.cpp
+├── Temperature-Converter/
+│   └── main.cpp
+└── Number-Guessing-Game/
+    └── main.cpp
 ```
 
-## My Rules
+## Getting Started
 
-1. Build every project independently.
-2. Understand the logic before writing code.
-3. Avoid copying complete solutions.
-4. Improve projects by adding new features.
-5. Write clean, readable, and reusable code.
-6. Document progress regularly.
+Install a C++ compiler, then run a task from the repository root:
 
-## Progress Tracker
+```bash
+g++ Simple-Calculator/main.cpp -o simple-calculator
+./simple-calculator
+```
 
-| Milestone | Projects | Status |
-|---|---:|---|
-| Beginner | 15 | ✅ Started |
-| Fundamentals | 20 | Not Started |
-| Intermediate | 15 | Not Started |
-| Advanced & Professional | 20 | Not Started |
-| **Total** | **70** | **0/70** |
+## Contributing
 
-## Objective
-
-To become confident in C++ through consistent practice, independent problem-solving, and building projects that demonstrate practical programming skills.
-
-**One project at a time. One day at a time. Keep building.**
-
----
-
-*Language: C++*  
-*Challenge: 14 Days / 70 Projects*
+1. Choose one task.
+2. Create a task-named folder using kebab-case.
+3. Put the source in `main.cpp`.
+4. Test the program before marking the task complete.
+5. Update the progress and completed-task table in this README.
