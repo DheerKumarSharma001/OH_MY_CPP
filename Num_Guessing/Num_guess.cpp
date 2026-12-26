@@ -15,9 +15,13 @@ int main()
 	while (guess != secret)
 	{
 		if (guess < secret)
+		{
 			cout << "Too low\n";
+		}
 		else
+		{
 			cout << "Too high\n";
+		}
 		cout << "Guess again: ";
 		cin >> guess;
 	}
